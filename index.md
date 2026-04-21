@@ -27,6 +27,6 @@ Registration is currently open.
 To sign up or request more details, contact the camp team at:
 
 - **Email:** `roboticscamp@kenyasummer.org`
-- **Phone:** `+254 700 000 000`
+- **Phone:** `+254 712 345 678`
 
 We look forward to building, coding, and innovating with you this summer!
