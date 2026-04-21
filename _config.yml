@@ -1,8 +1,8 @@
-title: Just the Docs Template
-description: A starter template for a Jeykll site using the Just the Docs theme!
+title: Kenya Summer Robotics Camp
+description: Official website for the Kenya Summer Robotics Camp.
 theme: just-the-docs
 
-url: https://just-the-docs.github.io
+url: https://koyugibft.github.io/KenyaSummer
 
 aux_links:
-  Template Repository: https://github.com/just-the-docs/just-the-docs-template
+  View on GitHub: https://github.com/koyugibft/KenyaSummer
